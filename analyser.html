@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Analyzer ✨</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="analyzer-page">
+    <!-- Header -->
+    <header class="analyzer-header">
+        <div class="container">
+            <a href="index.html" class="back-link">← Back to Home</a>
+            <h1 class="page-title">Resume Analyzer ✨</h1>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="analyzer-main">
+        <div class="container">
+            <!-- Upload Section -->
+            <div class="upload-section">
+                <div class="card upload-card">
+                    <h2 class="card-title">Upload Your Resume</h2>
+                    <div class="upload-box" id="uploadBox">
+                        <div class="upload-icon">📄</div>
+                        <p class="upload-text">Click to upload or drag and drop</p>
+                        <p class="upload-subtext">PDF, DOC, DOCX (Max 5MB)</p>
+                        <input type="file" id="resumeFile" accept=".pdf,.doc,.docx" hidden>
+                        <button class="upload-button" id="uploadButton">Choose File</button>
+                    </div>
+                    <div id="fileName" class="file-name"></div>
+                </div>
+
+                <!-- Job Description -->
+                <div class="card job-card">
+                    <h2 class="card-title">Job Description</h2>
+                    <textarea 
+                        id="jobDescription" 
+                        class="job-textarea" 
+                        placeholder="Paste the job description here...&#10;&#10;Include requirements, qualifications, and key responsibilities for the best analysis."
+                    ></textarea>
+                </div>
+
+                <!-- Analyze Button -->
+                <button class="analyze-button" id="analyzeButton">
+                    🔍 Analyze Resume
+                </button>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section" id="resultsSection">
+                <div class="results-grid">
+                    <!-- Score Card -->
+                    <div class="result-card score-card">
+                        <h3 class="result-title">Resume Score</h3>
+                        <div class="score-display" id="scoreDisplay">
+                            <span class="score-number">--</span>
+                            <span class="score-total">/100</span>
+                        </div>
+                        <p class="score-label" id="scoreLabel">Upload and analyze to see your score</p>
+                    </div>
+
+                    <!-- Analysis Card -->
+                    <div class="result-card analysis-card">
+                        <h3 class="result-title">Analysis</h3>
+                        <p class="analysis-text" id="analysisText">
+                            Your detailed analysis will appear here after processing your resume 
+                            against the job description.
+                        </p>
+                    </div>
+
+                    <!-- Improvements Card -->
+                    <div class="result-card improvements-card">
+                        <h3 class="result-title">Improvements</h3>
+                        <ul class="improvements-list" id="improvementsList">
+                            <li>Upload your resume to get started</li>
+                            <li>Paste a job description for better results</li>
+                            <li>Click analyze to receive personalized tips</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
